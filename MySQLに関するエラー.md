@@ -12,3 +12,8 @@ MySQLのユーザーにアクセスできないエラーは
 ユーザーにグローバルレベルでALL権限を付与  
 grant all on *.* to 'user'@'host';    
 
+参考ページ  
+http://www.rubylife.jp/rails/model/index2.html  
+http://d.hatena.ne.jp/choripon/20110813/1313217565  
+  
+  
