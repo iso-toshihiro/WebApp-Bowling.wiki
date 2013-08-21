@@ -1,5 +1,14 @@
 生じたエラー  
 gem install mysql2でエラー  
 gem install mysql2 -- --with-mysql-dir=\"D:/Program Files/MySQL/MySQL Server 5.5\"  
-を自分の環境に合わせて実行
+を自分の環境に合わせて実行  
+  
+app実行時にmysql2.rbが無いとエラーが出た場合、Rubyのbin配下にlibmysql.dllを入れておく。  
+  
+rails server はデータベースを作成した後でないと、エラーが生じる。  
+データベースの作成は　rake db:create  
+  
+MySQLのユーザーにアクセスできないエラーは  
+ユーザーにグローバルレベルでALL権限を付与  
+grant all on *.* to 'user'@'host';    
 
