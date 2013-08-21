@@ -7,6 +7,7 @@ app実行時にmysql2.rbが無いとエラーが出た場合、Rubyのbin配下�
   
 rails server はデータベースを作成した後でないと、エラーが生じる。  
 データベースの作成は　rake db:create  
+DBができたか確かめるには、MySQLでmysql> show databases;  
   
 MySQLのユーザーにアクセスできないエラーは  
 ユーザーにグローバルレベルでALL権限を付与  
