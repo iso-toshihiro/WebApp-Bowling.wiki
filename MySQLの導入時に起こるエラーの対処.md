@@ -1,9 +1,9 @@
 Windows7  
-生じたエラー  
+
 ### gem install mysql2でエラー  
-``` ruby
+
 gem install mysql2 -- --with-mysql-dir=\"D:/Program Files/MySQL/MySQL Server 5.5\"  
-```
+
 を自分の環境に合わせて実行  
   
 ### app実行時にmysql2.rbが無いとエラー  
@@ -14,6 +14,7 @@ Rubyのbin配下に`libmysql.dll`を入れておく。
 ``` 
 grant all on *.* to 'user'@'host';    
 ```
+
 ### 注意
 rails server はデータベースを作成した後でないと、エラーが生じる。  
 データベースの作成は　`rake db:create`  
