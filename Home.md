@@ -1,3 +1,4 @@
 Welcome to the WebApp-Bowling wiki!
 
-* [[MySQLに関するエラー]]
+* [[MySQLを導入時に起こるエラーの対処]]
+* [[RESTについて]]
