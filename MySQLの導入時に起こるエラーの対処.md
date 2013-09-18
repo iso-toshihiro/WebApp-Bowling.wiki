@@ -53,6 +53,41 @@ gem install mysql2 -- --with-mysql-dir=\"C:/Program Files/MySQL/MySQL Server 5.6
 ``
   
 ### app実行時にmysql2.rbが無いとエラー  
+```
+C:\Users\034180_427220\Documents\GitHub\WebApp-Bowling\bowling>rails server
+C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13/lib/mysql2.rb
+:8:in `require': 126: 指定されたモジュールが見つかりません。   - C:/RailsInstall
+er/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13/lib/mysql2/mysql2.so (LoadEr
+ror)
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13/
+lib/mysql2.rb:8:in `<top (required)>'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/bundler-1.3.5/
+lib/bundler/runtime.rb:72:in `require'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/bundler-1.3.5/
+lib/bundler/runtime.rb:72:in `block (2 levels) in require'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/bundler-1.3.5/
+lib/bundler/runtime.rb:70:in `each'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/bundler-1.3.5/
+lib/bundler/runtime.rb:70:in `block in require'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/bundler-1.3.5/
+lib/bundler/runtime.rb:59:in `each'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/bundler-1.3.5/
+lib/bundler/runtime.rb:59:in `require'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/bundler-1.3.5/
+lib/bundler.rb:132:in `require'
+        from C:/Users/034180_427220/Documents/GitHub/WebApp-Bowling/bowling/conf
+ig/application.rb:7:in `<top (required)>'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/railties-3.2.1
+3/lib/rails/commands.rb:53:in `require'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/railties-3.2.1
+3/lib/rails/commands.rb:53:in `block in <top (required)>'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/railties-3.2.1
+3/lib/rails/commands.rb:50:in `tap'
+        from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/railties-3.2.1
+3/lib/rails/commands.rb:50:in `<top (required)>'
+        from script/rails:6:in `require'
+        from script/rails:6:in `<main>'
+```
 Rubyのbin配下に`libmysql.dll`を入れておく。    
   
 ### MySQLのユーザーにアクセスできないエラーは  
