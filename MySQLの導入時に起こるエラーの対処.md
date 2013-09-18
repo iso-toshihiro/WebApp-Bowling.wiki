@@ -33,9 +33,7 @@ Provided configuration options:
         --without-mysql-include=${mysql-dir}/include
         --with-mysql-lib
         --without-mysql-lib=${mysql-dir}/
-extconf.rb:37:in `<main>': undefined method `[]' for nil:NilClass (NoMethodError
-)
-
+extconf.rb:37:in `<main>': undefined method `[]' for nil:NilClass (NoMethodError)
 
 Gem files will remain installed in C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0
 .0/gems/mysql2-0.3.13 for inspection.
