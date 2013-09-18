@@ -43,13 +43,13 @@ An error occurred while installing mysql2 (0.3.13), and Bundler cannot continue.
 
 Make sure that `gem install mysql2 -v '0.3.13'` succeeds before bundling.
 ```
-```ruby
+`
 gem install mysql2 -- --with-mysql-dir=\"D:/Program Files/MySQL/MySQL Server 5.5\"  
-```
+`
 を自分の環境に合わせて実行。例えば、私の場合  
-```
+``
 gem install mysql2 -- --with-mysql-dir=\"C:/Program Files/MySQL/MySQL Server 5.6\"
-```
+``
   
 ### app実行時にmysql2.rbが無いとエラー  
 Rubyのbin配下に`libmysql.dll`を入れておく。    
