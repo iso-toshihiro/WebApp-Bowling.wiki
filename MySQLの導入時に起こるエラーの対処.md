@@ -88,7 +88,8 @@ ig/application.rb:7:in `<top (required)>'
         from script/rails:6:in `require'
         from script/rails:6:in `<main>'
 ```
-Rubyのbin配下に`libmysql.dll`を入れておく。    
+Rubyのbin配下に`libmysql.dll`を入れておく。 
+`libmysql.dll`はMySQL/MySQL Server 5.6/lib/にある。
   
 ### MySQLのユーザーにアクセスできないエラーは  
 ユーザーにグローバルレベルでALL権限を付与 
