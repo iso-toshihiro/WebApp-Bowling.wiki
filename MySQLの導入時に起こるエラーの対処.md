@@ -11,9 +11,8 @@ checking for rb_wait_for_single_fd()... yes
 checking for rb_hash_dup()... yes
 checking for rb_intern3()... yes
 *** extconf.rb failed ***
-Could not create Makefile due to some reason, probably lack of necessary
-libraries and/or headers.  Check the mkmf.log file for more details.  You may
-need configuration options.
+Could not create Makefile due to some reason, probably lack of necessary libraries and/or headers.
+Check the mkmf.log file for more details.  You may need configuration options.
 
 Provided configuration options:
         --with-opt-dir
@@ -35,10 +34,8 @@ Provided configuration options:
         --without-mysql-lib=${mysql-dir}/
 extconf.rb:37:in `<main>': undefined method `[]' for nil:NilClass (NoMethodError)
 
-Gem files will remain installed in C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0
-.0/gems/mysql2-0.3.13 for inspection.
-Results logged to C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.
-3.13/ext/mysql2/gem_make.out
+Gem files will remain installed in C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13 for inspection.
+Results logged to C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13/ext/mysql2/gem_make.out
 An error occurred while installing mysql2 (0.3.13), and Bundler cannot continue.
 
 Make sure that `gem install mysql2 -v '0.3.13'` succeeds before bundling.
@@ -55,8 +52,8 @@ gem install mysql2 -- --with-mysql-dir=\"C:/Program Files/MySQL/MySQL Server 5.6
 ### app実行時にmysql2.rbが無いとエラー  
 ```
 C:\Users\034180_427220\Documents\GitHub\WebApp-Bowling\bowling>rails server
-C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13/lib/mysql2.rb
-:8:in `require': 126: 指定されたモジュールが見つかりません。   - C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13/lib/mysql2/mysql2.so (LoadError)
+C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13/lib/mysql2.rb:8:in `require': 126: 指定されたモジュールが見つかりません。
+- C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13/lib/mysql2/mysql2.so (LoadError)
         from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/mysql2-0.3.13/lib/mysql2.rb:8:in `<top (required)>'
         from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/bundler-1.3.5/lib/bundler/runtime.rb:72:in `require'
         from C:/RailsInstaller/Ruby2.0.0/lib/ruby/gems/2.0.0/gems/bundler-1.3.5/lib/bundler/runtime.rb:72:in `block (2 levels) in require'
