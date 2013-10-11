@@ -8,3 +8,5 @@ git pull
 ```
 git checkout -t origin/branch_A
 ```
+
+### 過去の状態に戻したい
