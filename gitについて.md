@@ -10,3 +10,13 @@ git checkout -t origin/branch_A
 ```
 
 ### 過去の状態に戻したい
+3つの方法（reset、revert、checkout）
+１、checkout
+checkoutでHEADを好きなcommitまで移動させ、commit時のソースを見ることができる。
+```
+git checkout <commitのハッシュ>
+```
+ここで、新しいブランチを作る。
+```
+git checkout -b <ブランチ名>
+```
