@@ -3,3 +3,4 @@ Welcome to the WebApp-Bowling wiki!
 * [[MySQLの導入時に起こるエラーの対処]]
 * [[RESTについて]]
 * [[gitについて]]
+* [[RAILSについて]]
