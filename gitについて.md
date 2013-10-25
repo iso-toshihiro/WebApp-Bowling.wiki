@@ -20,3 +20,8 @@ git checkout <commitのハッシュ>
 ```
 git checkout -b <ブランチ名>
 ```
+
+### ローカルでバッチを動かしたい
+```
+bundle exec foreman start
+```
