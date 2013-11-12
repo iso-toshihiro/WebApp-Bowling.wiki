@@ -3,3 +3,14 @@
 ```
 RAILS_ENV=test bundle exec rake db:migrate:reset && bundle exec rake db:seed
 ```
+  
+### DBの確認
+ローカルではDBは見れないので、rails上のコンソールで確認  
+```
+bundle exec rails dbconsole
+```
+PWは  
+```
+show databases;
+```
+でDBが入っているか確認
