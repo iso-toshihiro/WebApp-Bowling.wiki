@@ -5,4 +5,4 @@ Welcome to the WebApp-Bowling wiki!
 * [[gitについて]]
 * [[RAILSについて]]
 * [[インフラ系]]
-* [[RSPECについて]]
+* [[SPECについて]]
