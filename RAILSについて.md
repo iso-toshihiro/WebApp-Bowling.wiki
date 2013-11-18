@@ -25,3 +25,4 @@ railsサーバを起動するときはPumaを入れる。
 ```
 bundle exec rails server Puma
 ```
+Pumaを入れないと、デフォルトでweblicが立ち上がり、アラートがばんばん出る。
