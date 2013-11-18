@@ -20,3 +20,8 @@ show databases;
 rake db:seed
 ```
 seedを流して、カンパニーを作成
+###railsサーバー起動
+railsサーバを起動するときはPumaを入れる。
+```
+bundle exec rails server Puma
+```
