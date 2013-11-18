@@ -19,7 +19,7 @@ bundle exec rspec spec/requests/
 ```
 
 ###assetsについて
-Public配下のassetsがあると、サーバーは優先して、このファイルを見に行く。  
+Public配下にassetsがあると、サーバーは優先して、このファイルを見に行く。  
 よって、更新したり、削除したりしても、残ったままになるので、  
 assetsを作ったり、消したりしたら、サーバーを再起動。  
 基本的に`public/assets`は存在しなくてよい。
