@@ -33,3 +33,22 @@ bundle exec foreman start
 ```
 git fetch -p
 ```
+
+##スキーマファイル関連
+###スキーマファイルの更新
+スキーマファイル`schema.rb`を直接書き換えることはまず無い。  
+`<大原則>`マイグレーションファイルを作り、マイグレート`be rake db:migrate`してスキーマファイルを更新する。 
+マイグレーションファイルを追加しただけ(マイグレートしていない)のコミットのブランチを持ってきた場合、マイグレートするとスキーマファイルが更新されるという奇妙な現象が起こる。(このケースはよくある！)こうなると、スキーマファイルをpushするとかしないとブランチを移動することもできなくなる。  
+スキーマファイルも当然、gitで管理されるファイル。
+###DBが違う内容のブランチを移動する場合(スキーマファイルが更新された場合とか)
+```
+be rake db:migrate:reset
+git checkout <ブランチ名>
+be rake db:migrate:reset
+be rake db:seed
+be rake db:test:prepare
+```
+一回目の`be rake db:migrate:reset`でDBをすべて捨てる。  
+二回目の`be rake db:migrate:reset`でDBを作り直す。  
+カンパニーIDも消えているので、`be rake db:seed`で作り直す。  
+テスト環境も再セット。
