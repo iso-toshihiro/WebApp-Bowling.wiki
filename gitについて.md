@@ -64,7 +64,7 @@ be rake db:test:prepare
 git stash (save)             ←現在のブランチのワークツリーを一時的に保存する。 
 git stash save "message"     ←現在のブランチのワークツリーをメッセージ付きで一時的に保存する。
 git stash list               ←現在保存されているstashを確認する。
-git stash pop (stash@{1})    ←stashをブランチに適用し、保存したものを削除する。
-git stash apply (stash@{1})  ←stashをブランチに適用し、保存したものは削除しない。
-git stash drop (stash@{1})
+git stash pop (stash@{1})    ←スタッシュの最新のもの(stash@{0})(指定すればstash@{1})をブランチに適用し、保存したものを削除する。
+git stash apply (stash@{1})  ←スタッシュをブランチに適用し、保存したものは削除しない。
+git stash drop (stash@{1})   ←スタッシュを削除する。
 ```
