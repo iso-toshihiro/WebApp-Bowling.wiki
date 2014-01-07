@@ -72,7 +72,10 @@ proc{[ターゲットオブジェクト].[ターゲットメソッド]}.should r
 letはRspecのdescribeブロック内で「メモ化されたヘルパーメソッド（memorized helper method）」を定義するメソッド。  
 let で定義されたメソッドは、初回呼び出しの際の戻り値を覚えておいて、毎回同一のオブジェクトを返す。  
 let で定義されたメソッドは、各 specify ブロックで記述されたコード（エグザンプル）の実行が終わると戻り値の記憶を失う。  
-  
+```
+let(:path) { '/api/videos.json' }
+let(:user) { create()}
+```
   
 ### subject
 subject を使うと、 subject ブロックの評価結果が it 内の should のレシーバになる。
@@ -84,5 +87,5 @@ subject{ @filter }
 it{ should be_true }
 ```
 
+###deviceのテストヘルパー sign_in, sign_outメソッド
   
-
