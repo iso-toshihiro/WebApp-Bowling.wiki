@@ -71,7 +71,9 @@ proc{[ターゲットオブジェクト].[ターゲットメソッド]}.should r
 ### let
 letはRspecのdescribeブロック内で「メモ化されたヘルパーメソッド（memorized helper method）」を定義するメソッド。  
 let で定義されたメソッドは、初回呼び出しの際の戻り値を覚えておいて、毎回同一のオブジェクトを返す。  
-let で定義されたメソッドは、各 specify ブロックで記述されたコード（エグザンプル）の実行が終わると戻り値の記憶を失う。  
+let で定義されたメソッドは、各 specify ブロックで記述されたコード（エグザンプル）の実行が終わると戻り値の記憶を失う。 
+itはspecifyやexampleと置き換えが効く。  
+itはかつてspecifyだった。 
 ```
 let(:path) { '/api/videos.json' }
 let(:user) { create()}
@@ -89,3 +91,10 @@ it{ should be_true }
 
 ###deviceのテストヘルパー sign_in, sign_outメソッド
   
+ユーザー管理を行うために、ユーザー登録、認証・認可のRailsプラグイン Dvise 
+
+##コントローラーのテスト
+* ページにアクセスしてサクセスが返ることと、期待するテンプレートを表示することを確認する
+ * 画面にアクセスするのは get :アクション名
+ * 成功が返るのは response.should be_success
+ ** テンプレートの表示判定は response.should render_template("XXXX")
