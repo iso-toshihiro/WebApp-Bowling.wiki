@@ -76,8 +76,11 @@ let で定義されたメソッドは、各 specify ブロックで記述され�
   
 ### subject
 subject を使うと、 subject ブロックの評価結果が it 内の should のレシーバになる。
-```
+```ruby
 subject{....}
+it{ should ... }
+例
+subject{ @filter }
 it{ should be_true }
 ```
 
