@@ -45,6 +45,19 @@ end
 ### メソッド群
 * shoud_not
 * be_true
+### expect記法
+should記法は古い。expectで書く。
+```ruby
+foo.should → expect(foo).to 
+foo.should_not → expect(foo).not_to 
+
+expect(foo).to eq bar
+expect("a string").not_to match /a regex/
+expect([1, 2, 3]).to match_array [2, 1, 3]
+
+expect(foo).to be < bar  # <=, >, >= も同様
+```
+
 
 ## 例外が発行されたかどうかのチェック
 ```ruby
