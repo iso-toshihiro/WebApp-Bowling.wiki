@@ -95,6 +95,8 @@ it{ should be_true }
 
 ##コントローラーのテスト
 * ページにアクセスしてサクセスが返ることと、期待するテンプレートを表示することを確認する
- * 画面にアクセスするのは get :アクション名
- * 成功が返るのは response.should be_success
- ** テンプレートの表示判定は response.should render_template("XXXX")
+ * 画面にアクセスするのは `get :アクション名`
+ * 成功が返るのは `response.should be_success`
+ * テンプレートの表示判定は `response.should render_template("XXXX")`
+
+参考：http://d.hatena.ne.jp/koda_hd28v/20110223/1298476724
