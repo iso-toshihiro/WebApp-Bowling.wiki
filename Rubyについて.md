@@ -10,6 +10,11 @@ string1 = <<EOS.strip_heredoc
   efg
 EOS
 
+string2 = <<-EOS.strip_heredoc
+  abcd
+  efg
+ EOS
+
 <実行結果>
 string
   abcd
