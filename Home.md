@@ -7,4 +7,6 @@ Welcome to the WebApp-Bowling wiki!
 * [[RAILSについて]]
 * [[インフラ系]]
 * [[SPECについて]]
+* [[HTMLについて]]
+* [[CSSについて]]
 * [[営業のぼやき]]
