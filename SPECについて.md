@@ -6,7 +6,11 @@ bundle exec rspec ファイル名
 ```
 bundle exec rspec spec/controllers
 ```
-
+行を指定して実行したい場合
+bundle exec rspec ファイル名のパス:行番号
+```
+bundle exec rspec spec/controllers/test_spec.rb:192
+```
 ### rspecがすべて落ちる場合
 1. MySQLエラーの場合、テスト環境のテーブルが準備されているかチェック  
 `be rake db:test:prepare`
