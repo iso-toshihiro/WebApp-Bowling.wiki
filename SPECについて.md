@@ -7,6 +7,10 @@ bundle exec rspec ファイル名
 bundle exec rspec spec/controllers
 ```
 
+### rspecがすべて落ちる場合
+1. MySQLエラーの場合、テスト環境のテーブルが準備されているかチェック  
+`be rake db:test:prepare`
+
 ###リクエストスペックの実行の仕方
 まず、`public/assets`を消去する。 次のステップで更新されるので、古いファイルを削除。 
 次に、以下を実行。
