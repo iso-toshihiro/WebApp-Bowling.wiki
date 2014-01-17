@@ -1,4 +1,5 @@
 * [[SPECの書き方]] 
+* [[Turnipの書き方]] 
 
 ###rspecの実行の仕方   
 bundle exec rspec ファイル名  
