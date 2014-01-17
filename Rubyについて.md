@@ -1,4 +1,4 @@
-## ヒアドキュメント
+# ヒアドキュメント
 ```ruby
 string = <<EOS
   abcd
@@ -26,3 +26,14 @@ efg
 ```
 `.strip_heredoc`は行頭のインデントを消せる。  
 `-EOS`は最終行のEOSの前にタブや空白を書ける。
+
+# Object#try メソッド
+例えば、`user.name`を`user.try(:name)`として使用。  
+userがnilの場合、`user.name`はNoMethodErrorになるが、
+`user.try(:name)`はnilを返してくれる。
+```ruby
+user = nil
+user.name => NoMethodError
+user.try(:name) => nil
+```
+
