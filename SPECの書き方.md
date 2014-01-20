@@ -90,7 +90,7 @@ it{ should ... }
 例
 subject{ @filter }
 it{ should be_true }
-# @filter.should be true と同じ
+# @filter.should be_true と同じ
 ```
 
 ###deviceのテストヘルパー sign_in, sign_outメソッド
