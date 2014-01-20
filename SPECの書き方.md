@@ -68,16 +68,19 @@ expect(foo).to be < bar  # <=, >, >= も同様
 proc{[ターゲットオブジェクト].[ターゲットメソッド]}.should raise_error
 ```
 
-### let
-letはRspecのdescribeブロック内で「メモ化されたヘルパーメソッド（memorized helper method）」を定義するメソッド。  
-let で定義されたメソッドは、初回呼び出しの際の戻り値を覚えておいて、毎回同一のオブジェクトを返す。  
-let で定義されたメソッドは、各 specify ブロックで記述されたコード（エグザンプル）の実行が終わると戻り値の記憶を失う。 
-itはspecifyやexampleと置き換えが効く。  
+### `let`と`let!`
+`let`はRspecのdescribeブロック内で「メモ化されたヘルパーメソッド（memorized helper method）」を定義するメソッド。  
+`let` で定義されたメソッドは、初回呼び出しの際の戻り値を覚えておいて、毎回同一のオブジェクトを返す。  
+`let` で定義されたメソッドは、各 specify ブロックで記述されたコード（example）の実行が終わると戻り値の記憶を失う。 
+itはspecifyやexampleと置き換えができる。  
 itはかつてspecifyだった。 
-```
+```ruby
 let(:path) { '/api/videos.json' }
-let(:user) { create()}
+let(:user) { create() }
+#userやpathが呼ばれた時にオブジェクトを作る。
 ```
+`let`はオブジェクトが呼ばれた時に作成する。`let!`はその場でオブジェクトを作成する。  
+N2プロジェクトでは、できるだけ`let`を使用する。
   
 ### subject
 subject を使うと、 subject ブロックの評価結果が it 内の should のレシーバになる。
