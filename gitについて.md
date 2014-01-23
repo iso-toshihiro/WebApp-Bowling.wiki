@@ -27,6 +27,8 @@ git merge <取り込みたいブランチ>
 例
 git merge origin/develop
 ```
+さらに安全で丁寧にやるには、最新のdevelopをローカルのdevelopに取り込んで、ローカルのdevelopを取り込む。
+
 ### ローカルでバッチを動かしたい
 ```
 bundle exec foreman start
