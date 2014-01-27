@@ -1,6 +1,6 @@
-## Rspecのテンプレート構造
 * [[Turnipの書き方]]
 
+## Rspecのテンプレート構造
 ```ruby
 describe 'テスト対象' do
   context '状態' do
