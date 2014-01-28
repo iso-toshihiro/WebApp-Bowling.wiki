@@ -1,4 +1,15 @@
 ### MIME TYPE
 ファイルの形式は拡張子で判断されるが、WEBでは拡張子の他に、MIME TYPEで判断する。  
 MIME TYPEは「タイプ名/サブタイプ名」の形式の文字列で記述される。  
-WEBサーバとWEBブラウザではMIME TYPEでファイル形式を指定する。  
+WEBサーバとWEBブラウザではMIME TYPEでファイル形式を指定する。   
+
+**例**
+
+|ファイル形式　   | 拡張子 |MIME TYPE|
+|---------------|-------|----------|
+|テキスト	|.txt	 |text/plain|
+|HTML文書	|.htm .html	|text/html|
+|GIF画像         |.gif	|image/gif|
+|JPEG画像	|.jpg .jpeg	|image/jpeg|
+|Word文書	|.doc	|application/msword|
+|PDF文書	        |.pdf	|application/pdf |
