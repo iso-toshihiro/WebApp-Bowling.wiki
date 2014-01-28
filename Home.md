@@ -10,5 +10,6 @@ Welcome to the WebApp-Bowling wiki!
 * [[SPECについて]]
 * [[HTMLについて]]
 * [[CSSについて]]
+* [[IT Words]]
 * [[便利な機能]]
 * [[営業のぼやき]]
