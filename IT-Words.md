@@ -1,3 +1,8 @@
+### YAML
+データ構造やオブジェクトを文字列として表現するためのデータ形式の一つ。  
+設定ファイルやデータの保存、交換によく用いられる。
+
+
 ### MIME TYPE
 ファイルの形式は拡張子で判断されるが、WEBでは拡張子の他に、MIME TYPEで判断する。  
 MIME TYPEは「タイプ名/サブタイプ名」の形式の文字列で記述される。  
@@ -13,3 +18,4 @@ WEBサーバとWEBブラウザではMIME TYPEでファイル形式を指定す�
 |JPEG画像	|.jpg .jpeg	|image/jpeg|
 |Word文書	|.doc	|application/msword|
 |PDF文書	        |.pdf	|application/pdf |
+
