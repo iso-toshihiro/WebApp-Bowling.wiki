@@ -20,9 +20,11 @@ hamlでは`.`で区切る。
 ```
 
 ##　form要素
-Railsにはform要素を生成するヘルパーメソッドとして、form_tagとform_forの２種類がある。
-form_forは特定のモデルに特化したformを作るメソッド
-form_tagは
+Railsにはform要素を生成するヘルパーメソッドとして、form_tagとform_forの２種類がある。  
+form_forは特定のモデルに特化したformを作るメソッド  
+form_tagは  
+参照：http://d.hatena.ne.jp/maeharin/20120811/p1
+
 
 
 ## タグリファレンス
@@ -32,4 +34,3 @@ form_tagは
 `<span>`~`</span>`で囲んだ範囲をひと固まりにして、スタイルシートを適用する。  
 同様に`<div>`も。  
 `<span>`はインライン要素で、`<div>`はブロック要素。
-
