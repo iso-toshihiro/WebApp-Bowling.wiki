@@ -12,5 +12,6 @@ Welcome to the WebApp-Bowling wiki!
 * [[CSSについて]]
 * [[JavaScript関連]]
 * [[IT Words]]
+* [[For good study]]
 * [[便利な機能]]
 * [[営業のぼやき]]
