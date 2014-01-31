@@ -19,7 +19,16 @@ hamlでは`.`で区切る。
 .sample1.sample2.sample3
 ```
 
-##　form要素
+## id
+hamlには`#`を用いて、idを省略して付与できる。
+```haml
+%div#sample
+```
+```html
+<div id="sample"/>
+```
+
+##form要素
 Railsにはform要素を生成するヘルパーメソッドとして、form_tagとform_forの２種類がある。  
 form_forは特定のモデルに特化したformを作るメソッド  
 form_tagは汎用的なformを作る為のメソッド  
