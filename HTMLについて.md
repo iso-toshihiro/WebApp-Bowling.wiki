@@ -35,6 +35,8 @@ form_tagは汎用的なformを作る為のメソッド
 参照：http://d.hatena.ne.jp/maeharin/20120811/p1
 
 
+### ラベル要素
+参考: http://www.tagindex.com/html_tag/form/label.html
 
 ## タグリファレンス
 
