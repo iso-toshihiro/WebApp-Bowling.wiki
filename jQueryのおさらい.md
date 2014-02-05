@@ -46,3 +46,6 @@ $('セレクタ').focus()
 **Manipulation** ... 要素に関するメソッド  
 **CSS** ............ CSSに関するメソッド  
 **Effects** ........ エフェクト効果に関するメソッド  
+
+### uploadメソッド
+upload(url, data, callback, type)
