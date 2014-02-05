@@ -38,7 +38,7 @@ user.try(:name) => nil
 ```
 
 ### present?　メソッド
-= !brank?を実行。  
+!brank?を実行。  
 unless hoge.blank? = if hoge.present?  
 とできる。  
 blamk?はnilか空のオブジェクトを判定する。
