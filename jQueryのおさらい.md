@@ -48,4 +48,14 @@ $('セレクタ').focus()
 **Effects** ........ エフェクト効果に関するメソッド  
 
 ### uploadメソッド
-upload(url, data, callback, type)
+type属性にfileを指定した`<input>`タグのidをjQueryで呼び出す。
+```html
+<input id="id_upload" type="file"/>
+```
+```js
+$('#id_upload').upload(url, data, callback, type) 
+``` 
+url........送信先のurl。このurlにデータをpostする。(postは`<form>`タグで指定)  
+data.......サーバに送信するデータ  
+callback...送信後に呼び出される関数  
+type.......callbackの引数の形式('json','text','xml','html','script')で指定
