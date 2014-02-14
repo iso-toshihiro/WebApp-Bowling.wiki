@@ -5,7 +5,7 @@ Welcome to the WebApp-Bowling wiki!
 * [[gitについて]]
 * [[GitHubについて]]
 * [[Rubyについて]]
-* [[RAILSについて]]
+* [[Railsについて]]
 * [[インフラ系]]
 * [[SPECについて]]
 * [[HTMLについて]]
