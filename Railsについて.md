@@ -63,3 +63,27 @@ end
 
 * コンソールでDBデータを操作、更新したいとき
 `save`でも`save!`でもOK!!
+
+### render(レンダリング)
+viewのテンプレート(HTML)を呼び出す。  
+renderにオプションをつけることができる。
+```ruby
+render オプション
+```
+
+|option|説明|
+|--------|------|
+|partial:| 部分テンプレートを表示する|
+|action:|他のアクションのテンプレートを表示する|
+
+BASICの例
+```ruby
+render partial: 'multisheet_excel_files/select_sheet'
+```
+`partial:`で `views/multisheet_exel_files/_select_sheet.html.haml` を呼び出している。   
+部分テンプレートにローカル変数を渡す場合 `:locals` を使用
+```ruby
+render partial: 'user', locals: { val1: xxx, val2: yyy }
+```
+
+
