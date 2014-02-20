@@ -51,3 +51,20 @@ form_tagは汎用的なformを作る為のメソッド
 type属性で様々な部品を選択できる。  
 type="file" ファイル選択  
 type="text" テキスト入力欄
+
+### 非表示
+```html
+<div style="visibility:hidden">～</div> #非表示
+<div style="visibility:visible">～</div>	 #表示
+```
+hamlでは
+```haml
+%div{style: 'visibility:hidden'}
+```
+これをjQueryで制御するためには
+```js
+$('CSSセレクタ').css('visibility', 'hidden');
+$('CSSセレクタ').css('visibility', 'visible');
+```
+注意
+`visibility`では
