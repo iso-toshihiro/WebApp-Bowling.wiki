@@ -52,7 +52,8 @@ type属性で様々な部品を選択できる。
 type="file" ファイル選択  
 type="text" テキスト入力欄
 
-### 非表示
+## 非表示
+### visibility
 ```html
 <div style="visibility:hidden">～</div> #非表示
 <div style="visibility:visible">～</div>	 #表示
@@ -66,5 +67,23 @@ hamlでは
 $('CSSセレクタ').css('visibility', 'hidden');
 $('CSSセレクタ').css('visibility', 'visible');
 ```
-注意
-`visibility`では
+注意  
+`visibility`ではタグは非表示になる。**タグの存在は消えない。**  
+**タグのあった部分はそのまま残るので、レイアウトは変更されない！！**  
+### display
+```html
+<div style="display:none">～</div> #非表示
+<div style="display:">～</div>	 #表示
+```
+hamlでは
+```haml
+%div{style: 'display:none'}
+```
+これをjQueryで制御するためには
+```js
+$('CSSセレクタ').hide();
+$('CSSセレクタ').show();
+```
+注意  
+`display`ではタグの存在が消えたようになる。**タグの存在は消える。**  
+**タグのあった部分は縮まって無くなるので、レイアウトは変更される！！** 
