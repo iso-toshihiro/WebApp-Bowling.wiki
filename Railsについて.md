@@ -27,10 +27,30 @@ bundle exec rails server Puma
 ```
 Pumaを入れないと、デフォルトでweblicが立ち上がり、アラートがばんばん出る。
 
-###デザインが崩れたら、キャッシュクリアをしてみよ
+### デザインが崩れたら、キャッシュクリアをしてみよ
 ### 動作中に止めたいとき
 `binding.pry`をコードの中に差し込む
-
+# DB関連
+### DBのテーブルにカラムを追加する、削除する
+```
+rails generate migration クラス名(ex:AddColumnToTable) カラム名:データ型 カラム名:データ型
+rails generate migration クラス名(ex:RemoveColumnFromTable) カラム名:データ型 カラム名:データ型
+```
+クラス名には「Addカラム名Toテーブル名」という名前をつける。  
+削除する場合は「Removeカラム名Fromテーブル名」となる。  
+カラム名に関しては複数カラムを追加する場合は一つに指定できないので、別の文字でも良い。  
+実行すると、マイグレーションファイルスクリプトが作成される。  
+BASICの例
+```
+rails generate migration AddUseReservationNoticeToPostOnDemands use_reservation:boolean
+rails generate migration AddUseReservationNoticeToEmails use_reservation_notice:boolean
+```
+### マイグレーションをロールバックする
+```
+rake db:rollback         #１つ戻る
+rake db:rollback STEP=2  #２つ戻る
+```
+STEPで戻る数を指定できる。
 #コーディング
 ### `redirect_to`の`*_url` と`*_path`について
 `*_url`は絶対パス(http://.../...)で、`redirect_to`で用いる。HTTPの302リダイレクトの仕様上、絶対パスを使うのが妥当。  
@@ -85,5 +105,4 @@ render partial: 'multisheet_excel_files/select_sheet'
 ```ruby
 render partial: 'user', locals: { val1: xxx, val2: yyy }
 ```
-
 
