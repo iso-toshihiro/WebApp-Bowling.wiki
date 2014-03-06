@@ -13,7 +13,7 @@ FaxContactテーブル
 |:--------:|:---:|  
 |status  | 101 |  
   
-railsコンソール上で、まるまるコピー。
+railsコンソール上で、まるまるコピー。もしくは、ファイルにして、`require file.rb`。
 ```ruby
 def make_retry(id)
   fax = Facsimile.find(id)
