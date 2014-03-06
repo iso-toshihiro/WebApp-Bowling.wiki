@@ -13,17 +13,22 @@ FaxContactテーブル
 |:--------:|:---:|  
 |status  | 101 |  
   
-railsコンソール上で、２行目から実行。1行目はidを手で指定。
+railsコンソール上で、まるまるコピー。
 ```ruby
-id = 13
-fax = Facsimile.find(id)
+def make_retry(id)
+  fax = Facsimile.find(id)
 
-fax.status = 50101
-fax.delivery_end_at = DateTime.now - 1
-fax.save
+  fax.status = 50101
+  fax.delivery_end_at = DateTime.now - 1
+  fax.save
 
-contact = Facsimile.find(id).fax_contacts.last
-contact.status = 101
-contact.save
+  contact = Facsimile.find(id).fax_contacts.last
+  contact.status = 101
+  contact.save
+end
+```
+実行例
+```ruby
+make_retry 13
 ```
 
