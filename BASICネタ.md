@@ -1,0 +1,29 @@
+### FAXの再送信案件を作る方法
+変更するカラムは  
+Facsimileテーブル
+
+|カラム名 | 値 |
+|:--------:|:---:|  
+|status | 50101 |  
+|delivery_end_at | DateTimeで過去の時間に | 
+  
+FaxContactテーブル 
+
+|カラム名 | 値 |
+|:--------:|:---:|  
+|status  | 101 |  
+  
+railsコンソール上で、２行目から実行。1行目はidを手で指定。
+```ruby
+id = 13
+fax = Facsimile.find(id)
+
+fax.status = 50101
+fax.delivery_end_at = DateTime.now - 1
+fax.save
+
+contact = Facsimile.find(id).fax_contacts.last
+contact.status = 101
+contact.save
+```
+
