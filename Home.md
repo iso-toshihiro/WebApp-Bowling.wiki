@@ -11,6 +11,7 @@ Welcome to the WebApp-Bowling wiki!
 * [[HTMLについて]]
 * [[CSSについて]]
 * [[JavaScript関連]]
+* [[BASICネタ]]
 * [[IT Words]]
 * [[For good study]]
 * [[便利な機能]]
