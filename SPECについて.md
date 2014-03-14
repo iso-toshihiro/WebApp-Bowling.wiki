@@ -13,6 +13,10 @@ bundle exec rspec ファイル名のパス:行番号
 ```
 bundle exec rspec spec/controllers/test_spec.rb:192
 ```
+パラレルでturnipテストを流す場合(基本的なことはnexlink2のREADMEに書いてある)
+```
+bundle exec parallel_test --type turnip -n 3 spec/......
+```
 ### rspecがすべて落ちる場合
 1. MySQLエラーの場合、テスト環境のテーブルが準備されているかチェック  
 `be rake db:test:prepare`
