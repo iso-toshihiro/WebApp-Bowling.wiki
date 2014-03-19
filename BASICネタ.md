@@ -1,7 +1,7 @@
-### ステータスの値
+## ステータスの値
 active_enum.rbに記述されている
 
-### FAXの再送信案件を作る方法
+## FAXの再送信案件を作る方法
 変更するカラムは  
 Facsimileテーブル
 
@@ -34,4 +34,11 @@ end
 ```ruby
 make_retry 13
 ```
+
+## PDFの処理
+PDFにはメディアボックス(メディアサイズ)とクロップボックス(トリミングサイズ)が存在する。  
+ruby側（2-1の次へ）　mediabox  
+W2P　cropbox  
+ICA　cropbox  
+で判定
 
