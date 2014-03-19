@@ -16,7 +16,7 @@ FaxContactテーブル
 |:--------:|:---:|  
 |status  | 101 |  
   
-railsコンソール上で、まるまるコピー。もしくは、ファイルにして、`require file.rb`。
+railsコンソール上で、まるまるコピー。もしくは、ファイルにして、`require file.rb`。←うまくいかない
 ```ruby
 def make_retry(id)
   fax = Facsimile.find(id)
@@ -37,6 +37,7 @@ make_retry 13
 
 ## PDFの処理
 PDFにはメディアボックス(メディアサイズ)とクロップボックス(トリミングサイズ)が存在する。  
+クロップボックスはAdobe Readerのプロパティで表示されるサイズ。  
 ruby側（2-1の次へ）　mediabox  
 W2P　cropbox  
 ICA　cropbox  
