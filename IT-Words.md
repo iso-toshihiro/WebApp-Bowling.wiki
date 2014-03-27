@@ -19,3 +19,10 @@ WEBサーバとWEBブラウザではMIME TYPEでファイル形式を指定す�
 |Word文書	|.doc	|application/msword|
 |PDF文書	        |.pdf	|application/pdf |
 
+### コマンドラインツール
+CUI(character user interface)上で実行するコマンド(ツール)。  
+CUIは端末(Linux)とかターミナル(Mac)。  
+
+### Thor
+コマンドラインツールを簡単に作成できる支援ツール。  
+CUIで実行できるコマンドを作成する。git、bundlerのようなもの。
