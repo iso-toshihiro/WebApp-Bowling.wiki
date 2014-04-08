@@ -105,4 +105,18 @@ render partial: 'multisheet_excel_files/select_sheet'
 ```ruby
 render partial: 'user', locals: { val1: xxx, val2: yyy }
 ```
+### provideヘルパー
+layoutに動的にパラメータを引き渡したい時に使う。  
+viewで  
+パラメータをセットする
+```haml
+- provide(:key, value)
+- provide(key: value)
+```
+パラメータを呼び出して使う
+```haml
+- yield(:key)
+```
+
+
 
