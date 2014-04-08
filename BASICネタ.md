@@ -47,7 +47,7 @@ ICA　cropbox
 nexlink2のwikiで  
 「NEXLINK BASICの仕様について」 → 「自由差し込みについて」 → 「ここ にアクセスする」  
 「ここ」をクリックして「このまま続ける」でコードを表示させる。  
-一度表示させたら、そのページは閉じてもよい。　
-application.ymlの設定が正しければ、自由差込の編集ページが開ける。
+一度表示させたら、そのページは閉じてもよい。  
+application.ymlの設定が正しければ、自由差込の編集ページが開ける。  
 「ここ」へのリンク  
 https://lb-wpl-vpc-902131504.ap-northeast-1.elb.amazonaws.com/policyfile.xml
