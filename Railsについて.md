@@ -117,6 +117,12 @@ viewで
 ```haml
 - yield(:key)
 ```
-
-
+### current_page?
+指定したURLが現在表示されていれば、trueを返す。
+```ruby
+current_page?(:controller 'home', :action 'index')  #トップページ
+current_page?('/')  #トップページ
+current_page?(:controller 'content/emails', :action 'index')  #メールの一覧ページ
+current_page?('/content/emails')  #メールの一覧ページ
+```
 
