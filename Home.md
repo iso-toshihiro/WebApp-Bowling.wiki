@@ -13,6 +13,7 @@ Welcome to the WebApp-Bowling wiki!
 * [[JavaScript関連]]
 * [[BASICネタ]]
 * [[IT Words]]
+* [[メモ]]
 * [[For good study]]
 * [[便利な機能]]
 * [[営業のぼやき]]
