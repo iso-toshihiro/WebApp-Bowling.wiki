@@ -5,4 +5,5 @@ http://railsgirls.jp/
 自分もまだちゃんと読んでないので詳しいことは改めて。  
   
 議事録の取り方  
-http://d.hatena.ne.jp/HappymanOkajima/20110225/1298608948
+http://d.hatena.ne.jp/HappymanOkajima/20110225/1298608948  
+http://www.slideshare.net/koic/wiki-printed-as-manuscript
