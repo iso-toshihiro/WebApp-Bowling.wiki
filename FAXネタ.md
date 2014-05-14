@@ -6,4 +6,4 @@ Facsimile.find_by_parent_transaction_id(x)
 Facsimile.find_by_parent_transaction_id(x).id
 Facsimile.find_by_parent_transaction_id(x).status
 ```
-テスト送信Facsimileのparent_transaction_idが本送信案件のIDである。
+テスト送信`Facsimile`の`parent_transaction_id`が本送信案件のIDである。
