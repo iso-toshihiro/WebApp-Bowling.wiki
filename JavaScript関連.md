@@ -18,6 +18,12 @@ JavaScriptライブラリの一つで、**HTML/CSSを操作するためのライ
 JavaScriptを簡単に記述でき、追加機能も備えている。
 
 ## デバック方法
+文字列、数値など
 ```js
 alert("string");
 ```
+オブジェクト(配列、ハッシュなど)の場合
+```
+console.log('object:', object);
+```
+ブラウザコンソールに表示される
