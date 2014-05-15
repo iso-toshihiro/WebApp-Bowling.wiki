@@ -125,4 +125,21 @@ current_page?('/')  #トップページ
 current_page?(:controller 'content/emails', :action 'index')  #メールの一覧ページ
 current_page?('/content/emails')  #メールの一覧ページ
 ```
+## ログについて
+railsではproductionモードとdevelopmentモード、testモードがある。
+productionモードで出力されたログはproduction.logに  
+developmentモードで出力されたログはdevelopment.logに
+それぞれ出力される。
 
+production.logは運用チームが見やすいように整形して出力している。  
+development.logはRailsの出力をそのまま出力している。
+
+```rb
+Rails.logger
+```
+これでログを書くと、自動的にpuroduction.logとdevelopment.logを切り分けてくれる。
+cntroller内では
+```rb
+logger
+```
+でOK。
