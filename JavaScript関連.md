@@ -16,3 +16,8 @@ JavaScriptライブラリの一つで、**HTML/CSSを操作するためのライ
 
 ## CoffeeScript
 JavaScriptを簡単に記述でき、追加機能も備えている。
+
+## デバック方法
+```js
+alert("string");
+```
