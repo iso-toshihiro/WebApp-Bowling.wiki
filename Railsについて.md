@@ -126,7 +126,7 @@ current_page?(:controller 'content/emails', :action 'index')  #メールの一�
 current_page?('/content/emails')  #メールの一覧ページ
 ```
 ## ログについて
-railsではproductionモードとdevelopmentモード、testモードがある。
+railsではproductionモードとdevelopmentモード、testモードがある。  
 productionモードで出力されたログはproduction.logに  
 developmentモードで出力されたログはdevelopment.logに
 それぞれ出力される。
