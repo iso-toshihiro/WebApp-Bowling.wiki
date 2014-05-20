@@ -12,6 +12,6 @@ ICA　cropbox
 で判定
 
 ## 送信してもよい環境
-develop環境  
+#### develop環境  
 FAX送信 OK  
 オン便 OK  
