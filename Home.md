@@ -17,3 +17,5 @@ Welcome to the WebApp-Bowling wiki!
 * [[For good study]]
 * [[便利な機能]]
 * [[営業のぼやき]]
+
+[wiki2](https://github.com/nexway/nexlink2/wiki/iso)
