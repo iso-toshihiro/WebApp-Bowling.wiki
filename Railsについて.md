@@ -151,3 +151,7 @@ cntroller内では
 logger
 ```
 でOK。
+
+## Unicorn
+Railsのようなもの  
+アプリケーションサーバを立ち上げているアプリケーションサーバ
