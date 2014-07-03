@@ -1,1 +1,1 @@
-## TempFile
+## [TempFile](http://docs.ruby-lang.org/ja/2.0.0/class/Tempfile.html)
