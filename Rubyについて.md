@@ -1,3 +1,5 @@
+[リファレンス](http://docs.ruby-lang.org/ja/2.0.0/doc/index.html)
+[[Ruby class]]
 # ヒアドキュメント
 ```ruby
 string = <<EOS
