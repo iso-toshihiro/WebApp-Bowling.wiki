@@ -68,6 +68,11 @@ be rake db:test:prepare
 二回目の`be rake db:migrate:reset`でDBを作り直す。  
 カンパニーIDも消えているので、`be rake db:seed`で作り直す。  
 テスト環境も再セット。
+###migrateしたらスキーマファイルが更新された場合
+migrateしたら、スキーマファイルの更新がcommitされていない場合がある
+```
+git reset --hard
+```
 
 ##stashについて
 現在のブランチのワークツリーを一時的に保存するコマンド。  
