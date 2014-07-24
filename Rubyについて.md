@@ -45,3 +45,42 @@ unless hoge.blank? = if hoge.present?
 とできる。  
 blamk?はnilか空のオブジェクトを判定する。
 
+### extendとinclude
+#### extend
+extendは特異クラスとして取り込み、特異メソッド(クラスメソッド)として使えるようにする。
+```ruby
+module IncludedModule
+  def class_method
+    p 'class_method hello'
+  end
+end
+
+class ExtendClass
+  extend IncludedModule
+end
+
+ExtendClass.class_method
+```
+```
+"class_method hello"
+```
+#### include
+includeはクラスやモジュールに他のモジュールをインクルード（Mix-in）します。取り込んだメソッドはインスタンスメソッドとして使えるようになる。
+```ruby
+module IncludedModule
+  def instance_method
+    p 'instance_method hello'
+  end
+end
+
+class IncludeClass
+  include IncludedModule
+end
+
+IncludeClass.new.instance_method
+```
+```
+"instance_method hello"
+```
+
+
