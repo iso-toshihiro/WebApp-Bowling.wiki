@@ -45,7 +45,7 @@ unless hoge.blank? = if hoge.present?
 とできる。  
 blamk?はnilか空のオブジェクトを判定する。
 
-### extendとinclude
+## extendとinclude
 #### extend
 extendは特異クラスとして取り込み、特異メソッド(クラスメソッド)として使えるようにする。
 ```ruby
@@ -82,5 +82,15 @@ IncludeClass.new.instance_method
 ```
 "instance_method hello"
 ```
+
+## Rubyで外部コマンド(shellコマンドとか)を実行する
+### バッククォート
+`` ` ``を使う。←ちなみにこれはバッククォート２つで囲んでいる。
+```
+`pwd`　=> "/User/name/ruby/¥n"
+`hostname`
+`date`
+```
+[こちらを参考](http://qiita.com/tyabe/items/56c9fa81ca89088c5627)
 
 
