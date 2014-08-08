@@ -93,4 +93,12 @@ IncludeClass.new.instance_method
 ```
 [こちらを参考](http://qiita.com/tyabe/items/56c9fa81ca89088c5627)
 
+## Process
+### Process#pid
+カレントプロセスのプロセスIDを返す。変数`$$`も同じ。
+```
+Process.pid => 2094
+$$ => 2094
+```
+
 
