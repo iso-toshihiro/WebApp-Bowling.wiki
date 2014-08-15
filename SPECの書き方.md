@@ -1,4 +1,5 @@
 * [[Turnipの書き方]]
+* [スタブとモック]()
 
 ## Rspecのテンプレート構造
 ```ruby
@@ -106,3 +107,13 @@ it{ should be_true }
  * テンプレートの表示判定は `response.should render_template("XXXX")`
 
 参考：http://d.hatena.ne.jp/koda_hd28v/20110223/1298476724
+
+## スタブとモック
+### Method Stubs
+method stubsの書き方は３種類。  
+`book`オブジェクトの`title`メソッドを呼び出すと、`'The RSpec Book'`が返ってくる。
+```ruby
+allow(book).to receive(:title) { "The RSpec Book" }
+allow(book).to receive(:title).and_return("The RSpec Book")
+book = double("book", :title => "The RSpec Book") #ショートカット記法。第一引数は名前で、failuerの時に表示される。
+```
