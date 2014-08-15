@@ -1,5 +1,5 @@
 * [[Turnipの書き方]]
-* [スタブとモック]()
+* [スタブとモック](https://github.com/iso-toshihiro/WebApp-Bowling/wiki/SPEC%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9#%E3%82%B9%E3%82%BF%E3%83%96%E3%81%A8%E3%83%A2%E3%83%83%E3%82%AF)
 
 ## Rspecのテンプレート構造
 ```ruby
