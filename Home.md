@@ -6,7 +6,7 @@ Welcome to the WebApp-Bowling wiki!
 * [[GitHubについて]]
 * [[Rubyについて]]
 * [[Railsについて]]
-* [SQLについて]()
+* [SQLについて](https://github.com/iso-toshihiro/WebApp-Bowling/wiki/About-SQL)
 * [Softwareのいろいろ](Software)
 * [[SPECについて]]
 * [[HTMLについて]]
