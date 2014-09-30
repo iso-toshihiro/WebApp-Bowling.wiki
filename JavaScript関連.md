@@ -28,3 +28,7 @@ alert("string");
 console.log('object:', object);
 ```
 ブラウザコンソールに表示される
+#### コンソール上に要素を入力する
+```js
+$('.selected_file')
+```
