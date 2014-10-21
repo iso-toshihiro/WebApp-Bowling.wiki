@@ -9,6 +9,7 @@ Welcome to the WebApp-Bowling wiki!
 * [SQLについて](https://github.com/iso-toshihiro/WebApp-Bowling/wiki/About-SQL)
 * [Softwareのいろいろ](Software)
 * [Libraryのいろいろ](Library)
+* [[GEMについて]]
 * [[SPECについて]]
 * [[HTMLについて]]
 * [[CSSについて]]
