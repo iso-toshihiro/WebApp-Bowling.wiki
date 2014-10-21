@@ -1,5 +1,6 @@
 [リファレンス](http://docs.ruby-lang.org/ja/2.0.0/doc/index.html)
-[[Ruby class]]
+[[Ruby class]]  
+Method-> try present? freeze
 # ヒアドキュメント
 ```ruby
 string = <<EOS
@@ -28,8 +29,8 @@ efg
 ```
 `.strip_heredoc`は行頭のインデントを消せる。  
 `-EOS`は最終行のEOSの前にタブや空白を書ける。
-
-# Object#try メソッド
+# メソッド
+### Obj#try メソッド
 例えば、`user.name`を`user.try(:name)`として使用。  
 userがnilの場合、`user.name`はNoMethodErrorになるが、
 `user.try(:name)`はnilを返してくれる。
@@ -38,12 +39,14 @@ user = nil
 user.name => NoMethodError
 user.try(:name) => nil
 ```
-
 ### present?　メソッド
-!brank?を実行。  
+Railsで追加されたメソッド。!brank?を実行。  
 unless hoge.blank? = if hoge.present?  
 とできる。  
 blamk?はnilか空のオブジェクトを判定する。
+### Obj#freeze メソッド
+オブジェクトを凍結、変更を不可能にする。  
+凍結状態のオブジェクトを変更しようとすると、**Ruby1.8**では*TypeError*が、**Ruby1.9**では*RunTimeError*の例外が出る。
 
 ## extendとinclude
 #### extend
