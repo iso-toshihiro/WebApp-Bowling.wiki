@@ -59,3 +59,5 @@ url........送信先のurl。このurlにデータをpostする。(postは`<form
 data.......サーバに送信するデータ  
 callback...送信後に呼び出される関数  
 type.......callbackの引数の形式('json','text','xml','html','script')で指定
+### trigger('click')
+`trigger('click')`はaタグのリンクのクリックには使えない。
