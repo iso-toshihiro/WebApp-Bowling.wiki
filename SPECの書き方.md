@@ -63,6 +63,7 @@ expect("a string").not_to match /a regex/
 expect([1, 2, 3]).to match_array [2, 1, 3]
 
 expect(foo).to be < bar  # <=, >, >= も同様
+expect(find().text).to be_blank 
 ```
 
 
