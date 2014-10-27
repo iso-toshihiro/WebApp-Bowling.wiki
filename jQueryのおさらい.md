@@ -61,3 +61,6 @@ callback...送信後に呼び出される関数
 type.......callbackの引数の形式('json','text','xml','html','script')で指定
 ### trigger('click')
 `trigger('click')`はaタグのリンクのクリックには使えない。
+### .on('click')
+後から動的に追加された内容のクリックイベントは`.on`を使う。  
+[参考ページ](http://runble1.com/jquery-on-click/)
