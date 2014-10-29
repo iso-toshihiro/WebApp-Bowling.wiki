@@ -106,6 +106,7 @@ it{ should be_true }
  * 画面にアクセスするのは `get :アクション名`
  * 成功が返るのは `response.should be_success`
  * テンプレートの表示判定は `response.should render_template("XXXX")`
+ * インスタンス変数(@user)のチェックは `expect(assigns[:user]).to include 'user'`
 
 参考：http://d.hatena.ne.jp/koda_hd28v/20110223/1298476724
 
