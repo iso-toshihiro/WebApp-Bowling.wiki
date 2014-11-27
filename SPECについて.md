@@ -8,10 +8,14 @@ bundle exec rspec ファイル名
 ```
 bundle exec rspec spec/controllers
 ```
-行を指定して実行したい場合
+行を指定して実行したい場合  
 bundle exec rspec ファイル名のパス:行番号
 ```
 bundle exec rspec spec/controllers/test_spec.rb:192
+```
+ただし、itsだけの項は指定できないので、以下のようにする。
+```rb
+context "×××の場合", :focus => true do
 ```
 パラレルでturnipテストを流す場合(基本的なことはnexlink2のREADMEに書いてある)
 ```
