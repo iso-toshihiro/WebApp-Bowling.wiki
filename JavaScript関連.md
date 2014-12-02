@@ -1,3 +1,5 @@
+## Java Script
+[[Java Scriptの文法]]
 ## JASON [JavaScript Object Notation]
 テキストフォーマットの一種。シンプルで軽量。  
 null、真偽値、数値、文字列、配列、オブジェクトなどのデータを文字列で表現できる。  
