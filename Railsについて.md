@@ -170,7 +170,15 @@ current_page?('/')  #トップページ
 current_page?(:controller 'content/emails', :action 'index')  #メールの一覧ページ
 current_page?('/content/emails')  #メールの一覧ページ
 ```
-## ログについて
+## referer
+リファラ  
+ページAから、リンクで別のページに遷移したとき、遷移元の情報(ページAの情報)のこと。URLとか。
+アクセスログに記録されている。
+### request
+`request`でリクエストを送ってきたユーザのヘッダー情報や環境変数を取得できる。  
+`request.referer`で参照元のURLを取得できる。  
+
+# ログについて
 railsではproductionモードとdevelopmentモード、testモードがある。  
 productionモードで出力されたログはproduction.logに  
 developmentモードで出力されたログはdevelopment.logに
@@ -189,6 +197,6 @@ logger
 ```
 でOK。
 
-## Unicorn
+# Unicorn
 Railsのようなもの  
 アプリケーションサーバを立ち上げているアプリケーションサーバ
