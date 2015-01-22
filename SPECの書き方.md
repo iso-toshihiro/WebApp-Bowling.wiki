@@ -123,3 +123,8 @@ allow(book).to receive(:title) { "The RSpec Book" }
 allow(book).to receive(:title).and_return("The RSpec Book")
 book = double("book", :title => "The RSpec Book") #ショートカット記法。第一引数は名前で、failuerの時に表示される。
 ```
+### スタブの書き方
+`Obj#method`の場合
+```rb
+Obj.stub(:method).and_return(戻り値)
+```
