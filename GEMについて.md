@@ -10,10 +10,15 @@ be spring rspec spec/~
 ```
 
 ##ActiveRecord
-destroy_all ←関連したモデルまで削除できる
+destroy_all ←関連したモデルまで削除できる  
+#### ActiveRecordでSQLを直に打ちたいとき
+```
+ActiveRecord::Base.connection.select('show index from emails')
+```
+あるいは、`find_by_sql`を使う。
 
 ## Fakerの拡張
-`config/initialize/****.rb`としておき、以下のようにファイルを書くと拡張が可能。
+`config/initialize/****.rb`としておき、以下のようにファイルを書くと拡張が可能。(モンキーパッチ)
 Pathを指定する必要があるかも?
 ```rb
 module Faker
