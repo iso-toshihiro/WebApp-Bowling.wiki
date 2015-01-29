@@ -8,3 +8,7 @@ Railsにはviewを助けるヘルパーメソッドが用意されている。
 railsで自動で読み込んでくれるので、require include などは必要ない。  
 helperはどこからでも呼べてしまうので注意。同名のメソッドを作ってはいけない。
 
+
+### decoratorとhelperとmodel
+参考:http://shgam.hatenadiary.jp/entry/2014/09/17/194633
+
