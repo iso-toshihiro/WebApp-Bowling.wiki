@@ -32,7 +32,7 @@ module Faker
 end
 ```
 ## ActionArgs
-参考: http://tbpgr.hatenablog.com/entry/20130711/1373559226
+参考: http://tbpgr.hatenablog.com/entry/20130711/1373559226  
 一般的なリクエストパラメータの受け取り方は、毎回`params`を使うが、
 ```rb
 def hoge
