@@ -9,7 +9,7 @@ bundle exec spring rails cosole
 bundle exec spring rspec spec/~
 ```
 
-##ActiveRecord
+## ActiveRecord
 destroy_all ←関連したモデルまで削除できる  
 #### ActiveRecordでSQLを直に打ちたいとき
 ```rb
@@ -29,5 +29,21 @@ module Faker
       end
     end
   end
+end
+```
+## ActionArgs
+参考: http://tbpgr.hatenablog.com/entry/20130711/1373559226
+一般的なリクエストパラメータの受け取り方は、毎回`params`を使うが、
+```rb
+def hoge
+  @foo = params[foo]
+  @boo = params[boo]
+end
+```
+`action_args`を使えば、
+```rb
+def hoge(foo, boo)
+  @foo = foo
+  @boo = boo
 end
 ```
