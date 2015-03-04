@@ -3,7 +3,7 @@ http://satorumpen.blogspot.jp/2014/02/resque.html
 
 ## Spring
 `rake`や`rspec`、`rails console`の実行時間を早くできる?
-```
+```sh
 bundle exec spring rake routes
 bundle exec spring rails cosole
 bundle exec spring rspec spec/~
@@ -17,7 +17,7 @@ ActiveRecord::Base.connection.select('show index from emails')
 ```
 あるいは、`find_by_sql`を使う。
 #### liek検索
-```
+```rb
 User.where('name LIKE ?', '%Bob%')
 ```
 ## Fakerの拡張
