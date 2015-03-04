@@ -16,7 +16,10 @@ destroy_all ←関連したモデルまで削除できる
 ActiveRecord::Base.connection.select('show index from emails')
 ```
 あるいは、`find_by_sql`を使う。
-
+#### liek検索
+```
+User.where('name LIKE ?', '%Bob%')
+```
 ## Fakerの拡張
 `config/initialize/****.rb`としておき、以下のようにファイルを書くと拡張が可能。(モンキーパッチ)
 Pathを指定する必要があるかも?
