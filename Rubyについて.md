@@ -2,6 +2,15 @@
 [[Ruby class]]  
 [[正規表現|regular expression]]  
 Method-> try present? freeze
+# クラスメソッドの定義
+```rb
+class ClassNmae
+  class << self
+    def method
+    end
+  end
+end
+```
 # ヒアドキュメント
 ```ruby
 string = <<EOS
@@ -104,5 +113,4 @@ IncludeClass.new.instance_method
 Process.pid => 2094
 $$ => 2094
 ```
-
 
