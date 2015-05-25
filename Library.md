@@ -2,7 +2,7 @@
 エクセルのような形式フォームで編集できるライブラリ
 
 # Ruby
-## HTTPクライアント net/http
+## net/http
 ### GET
 http://docs.ruby-lang.org/ja/2.0.0/library/net=2fhttp.html
 ```rb
