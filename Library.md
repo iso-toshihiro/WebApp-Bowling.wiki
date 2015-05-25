@@ -16,3 +16,5 @@ res = Net::HTTP.start(url.host, url.port) {|http|
 }
 puts res.body
 ```
+## httpclient
+http://www.rubydoc.info/gems/httpclient/HTTPClient
