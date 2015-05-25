@@ -10,6 +10,11 @@ class ClassNmae
     end
   end
 end
+
+class ClassNmae
+  def self.method
+  end
+end
 ```
 # ヒアドキュメント
 ```ruby
