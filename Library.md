@@ -18,3 +18,4 @@ puts res.body
 ```
 ## httpclient
 http://www.rubydoc.info/gems/httpclient/HTTPClient
+http://sessan.hatenablog.com/entry/2012/07/28/183934
