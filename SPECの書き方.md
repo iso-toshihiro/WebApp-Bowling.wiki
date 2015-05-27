@@ -103,7 +103,7 @@ it{ should be_true }
 
 ##コントローラーのテスト
 * ページにアクセスしてサクセスが返ることと、期待するテンプレートを表示することを確認する
- * 画面にアクセスするのは `get :アクション名 {引数: 値}`
+ * 画面にアクセスするのは `get :アクション名, {引数: 値}`
  * 成功が返るのは `response.should be_success`
  * テンプレートの表示判定は `response.should render_template("XXXX")`
  * インスタンス変数(@user)のチェックは `expect(assigns[:user]).to include 'user'`  
