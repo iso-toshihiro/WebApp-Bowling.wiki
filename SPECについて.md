@@ -38,7 +38,13 @@ bundle exec rake assets:precompile
 bundle exec rspec spec/requests/
 ```
 
-###assetsについて
+### fixturesの読み込み方
+```rb
+require 'active_record/fixtures' #必要ないかも
+ActiveRecord::FixtureSet.create_fixtures(Rails.root.join('spec', 'fixtures'), 'corporations')
+```
+
+### assetsについて
 Public配下にassetsがあると、サーバーは優先して、このファイルを見に行く。  
 よって、更新したり、削除したりしても、残ったままになるので、  
 assetsを作ったり、消したりしたら、サーバーを再起動。  
