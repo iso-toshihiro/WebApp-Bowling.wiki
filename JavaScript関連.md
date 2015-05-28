@@ -18,8 +18,8 @@ JavaScriptライブラリの一つで、**HTML/CSSを操作するためのライ
 
 
 ## CoffeeScript
-JavaScriptを簡単に記述でき、追加機能も備えている。
-[文法|Coffee Script]
+JavaScriptを簡単に記述でき、追加機能も備えている。  
+[[文法|Coffee Script]]
 
 ## デバック方法
 文字列、数値など
