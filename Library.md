@@ -19,3 +19,13 @@ puts res.body
 ## httpclient
 http://www.rubydoc.info/gems/httpclient/HTTPClient
 http://sessan.hatenablog.com/entry/2012/07/28/183934
+#### Get
+```rb
+clnt = HTTPClient.new
+query = { 'keyword' => 'ruby', 'lang' => 'en' }
+res = clnt.get(uri, query)
+p res.status
+p res.contenttype
+p res.header['X-Custom']
+puts res.body
+```
