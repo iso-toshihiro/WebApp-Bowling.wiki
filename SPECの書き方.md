@@ -128,3 +128,7 @@ book = double("book", :title => "The RSpec Book") #ショートカット記法�
 ```rb
 Obj.stub(:method).and_return(戻り値)
 ```
+`Obj.method(param).method_2(hash).method_3`のスタブの書き方
+```rb
+Obj.stub_chain(:method, :method_2, :method_3).with(param).with(aaa: 'hash').with().and_return(戻り値)
+```
